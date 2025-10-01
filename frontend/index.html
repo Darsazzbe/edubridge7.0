@@ -145,7 +145,7 @@
         question: document.getElementById("question").value.trim()
       };
 
-      fetch("http://localhost:3000/api/contact", {
+      fetch("https://edubridge7-0.onrender.com/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(data)
@@ -175,3 +175,4 @@
   </script>
 </body>
 </html>
+
